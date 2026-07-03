@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Lyoe Lee — Data Sourcing &amp; Strategy at Citadel Securities | Hong Kong</title>
+<meta name="description" content="Lyoe Lee — Data Sourcing &amp; Strategy at Citadel Securities. 10+ years in financial data strategy, alternative data sourcing, and quantitative research across APAC markets." />
+<link rel="canonical" href="https://lyoelee.github.io/" />
+<meta name="google-site-verification" content="wWnR7GX_usYRrdIGyGus--zkuNuBYvMMnCPtNJki9U8" />
+<meta property="og:type" content="profile" />
+<meta property="og:title" content="Lyoe Lee — Data Sourcing &amp; Strategy at Citadel Securities" />
+<meta property="og:description" content="10+ years in financial data strategy, alternative data sourcing, and quantitative research across APAC markets. Based in Hong Kong SAR." />
+<meta property="og:url" content="https://lyoelee.github.io/" />
+<meta property="og:image" content="https://lyoelee.github.io/profile.png" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Lyoe Lee — Data Sourcing &amp; Strategy at Citadel Securities" />
+<meta name="twitter:description" content="10+ years in financial data strategy, alternative data sourcing, and quantitative research across APAC markets. Based in Hong Kong SAR." />
+<meta name="twitter:image" content="https://lyoelee.github.io/profile.png" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Lyoe Lee",
+  "url": "https://lyoelee.github.io/",
+  "image": "https://lyoelee.github.io/profile.png",
+  "jobTitle": "Data Sourcing & Strategy",
+  "worksFor": {
+    "@type": "Organization",
+    "name": "Citadel Securities"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Hong Kong",
+    "addressRegion": "Hong Kong SAR"
+  },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "University of Maryland, College Park" },
+    { "@type": "CollegeOrUniversity", "name": "Colby College" },
+    { "@type": "CollegeOrUniversity", "name": "Li Po Chun United World College" }
+  ],
+  "knowsLanguage": ["English", "Mandarin Chinese", "Cantonese", "Japanese"],
+  "knowsAbout": ["Financial Data Strategy", "Alternative Data Sourcing", "Quantitative Research", "Alpha Capture", "Data Management", "APAC Markets"],
+  "sameAs": [
+    "https://www.linkedin.com/in/lyoe",
+    "https://www.scirp.org/journal/PaperInformation?PaperID=25090"
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --paper:#f4ede2;
+    --paper-2:#ece2d2;
+    --ink:#231f1b;
+    --ink-soft:#5b5349;
+    --ink-faint:#8a8074;
+    --rule:#d8cbb6;
+    --accent:#b83c1f;
+    --accent-ink:#f4ede2;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto} }
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  a{color:inherit}
+  h1,h2,h3{font-family:'Fraunces',serif;letter-spacing:-0.01em;font-weight:600}
+  .mono{font-family:'Space Mono',monospace}
+
+  /* Skip link */
+  .skip-link{
+    position:absolute;left:-9999px;top:0;background:var(--ink);color:var(--paper);
+    padding:12px 20px;z-index:100;font-family:'Space Mono',monospace;font-size:13px;
+  }
+  .skip-link:focus{left:16px;top:16px}
+
+  a:focus-visible,button:focus-visible,.btn:focus-visible{
+    outline:2px solid var(--accent);outline-offset:3px;
+  }
+
+  ::selection{background:var(--accent);color:var(--accent-ink)}
+
+  /* MASTHEAD */
+  .masthead{
+    border-bottom:1px solid var(--ink);
+    padding:18px 0;
+    position:sticky;top:0;background:var(--paper);z-index:50;
+  }
+  .masthead-inner{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap}
+  .masthead .brand{font-family:'Fraunces',serif;font-weight:700;font-size:20px}
+  .masthead .brand .dot{color:var(--accent)}
+  .masthead-nav{display:flex;gap:24px;flex-wrap:wrap}
+  .masthead-nav a{
+    font-family:'Space Mono',monospace;font-size:12px;letter-spacing:.04em;text-transform:uppercase;
+    color:var(--ink-soft);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:2px;
+    transition:color .2s, border-color .2s;
+  }
+  .masthead-nav a:hover{color:var(--accent);border-color:var(--accent)}
+  .masthead-date{font-family:'Space Mono',monospace;font-size:12px;color:var(--ink-faint);white-space:nowrap}
+  @media(max-width:720px){ .masthead-date{display:none} }
+
+  /* HERO */
+  .hero{padding:64px 0 56px;border-bottom:1px solid var(--ink)}
+  .hero-grid{display:grid;grid-template-columns:1.6fr 1fr;gap:56px;align-items:end}
+  @media(max-width:860px){ .hero-grid{grid-template-columns:1fr;gap:36px} }
+  .kicker{
+    font-family:'Space Mono',monospace;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--accent);margin-bottom:20px;display:flex;align-items:center;gap:10px;
+  }
+  .kicker::before{content:'';width:28px;height:1px;background:var(--accent)}
+  h1.name{font-size:clamp(46px,7.4vw,92px);line-height:0.98;margin-bottom:22px}
+  .hero-role{font-size:clamp(18px,2.4vw,23px);color:var(--ink-soft);margin-bottom:10px;max-width:640px}
+  .hero-loc{font-family:'Space Mono',monospace;font-size:13px;color:var(--ink-faint);margin-bottom:28px}
+  .hero-lead{font-size:17px;color:var(--ink-soft);max-width:640px;margin-bottom:32px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:'Space Mono',monospace;font-size:13px;letter-spacing:.02em;
+    padding:12px 22px;border:1px solid var(--ink);text-decoration:none;
+    transition:background .2s, color .2s, border-color .2s;
+  }
+  .btn-primary{background:var(--ink);color:var(--paper)}
+  .btn-primary:hover{background:var(--accent);border-color:var(--accent)}
+  .btn-ghost{color:var(--ink)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+
+  /* photo: rectangular offset frame, duotone-ish */
+  .photo-frame{position:relative;max-width:320px;justify-self:end}
+  @media(max-width:860px){ .photo-frame{justify-self:start;max-width:260px} }
+  .photo-frame::before{
+    content:'';position:absolute;inset:14px -14px -14px 14px;border:1px solid var(--accent);z-index:0;
+  }
+  .photo-box{
+    position:relative;z-index:1;aspect-ratio:4/5;overflow:hidden;background:var(--paper-2);
+    border:1px solid var(--ink);
+  }
+  .photo-box img{
+    width:100%;height:100%;object-fit:cover;display:block;
+  }
+  .photo-box .fallback{
+    width:100%;height:100%;display:flex;align-items:center;justify-content:center;
+    font-family:'Fraunces',serif;font-size:64px;font-weight:700;color:var(--ink-faint);
+  }
+  .photo-cap{font-family:'Space Mono',monospace;font-size:11px;color:var(--ink-faint);margin-top:10px;text-align:right}
+  @media(max-width:860px){ .photo-cap{text-align:left} }
+
+  /* scroll reveal */
+  [data-r]{opacity:0;transform:translateY(14px)}
+  [data-r].reveal-in{opacity:1;transform:none;transition:opacity .6s ease, transform .6s ease}
+  @media (prefers-reduced-motion:reduce){
+    [data-r]{opacity:1;transform:none}
+  }
+
+  /* SECTION */
+  section{padding:72px 0;border-bottom:1px solid var(--rule)}
+  section:last-of-type{border-bottom:none}
+  .sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:44px}
+  .sec-num{font-family:'Space Mono',monospace;color:var(--accent);font-size:14px;flex-shrink:0}
+  .sec-head h2{font-size:clamp(26px,4vw,38px)}
+  .sec-rule{flex:1;height:1px;background:var(--rule)}
+
+  /* SUMMARY */
+  .summary-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:56px;align-items:start}
+  @media(max-width:860px){ .summary-grid{grid-template-columns:1fr;gap:32px} }
+  .summary-grid p{font-size:18px;color:var(--ink-soft);margin-bottom:18px}
+  .summary-grid p strong{color:var(--ink)}
+  .stat-list{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--ink)}
+  .stat{padding:18px 0;border-bottom:1px solid var(--rule)}
+  .stat:nth-child(odd){padding-right:20px;border-right:1px solid var(--rule)}
+  .stat .num{font-family:'Fraunces',serif;font-size:38px;font-weight:600;color:var(--accent);line-height:1}
+  .stat .lbl{font-family:'Space Mono',monospace;font-size:11.5px;color:var(--ink-faint);margin-top:6px;text-transform:uppercase;letter-spacing:.03em}
+
+  /* EXPERIENCE */
+  .job{padding:34px 0;border-top:1px solid var(--rule);display:grid;grid-template-columns:180px 1fr;gap:32px}
+  .job:first-child{border-top:none}
+  @media(max-width:720px){ .job{grid-template-columns:1fr;gap:10px} }
+  .job-meta{font-family:'Space Mono',monospace}
+  .job-idx{color:var(--accent);font-size:13px;display:block;margin-bottom:8px}
+  .job-date{color:var(--ink-faint);font-size:12.5px;display:block}
+  .job-loc{color:var(--ink-faint);font-size:12.5px;margin-top:4px}
+  .job-co{font-family:'Fraunces',serif;font-size:23px;font-weight:600;margin-bottom:4px}
+  .job-title{color:var(--accent);font-family:'Space Mono',monospace;font-size:13px;margin-bottom:16px}
+  .job ul{list-style:none;display:grid;gap:10px}
+  .job li{color:var(--ink-soft);font-size:15.5px;padding-left:22px;position:relative}
+  .job li::before{content:'—';position:absolute;left:0;color:var(--accent)}
+  .job li a{color:var(--accent);text-decoration:underline;text-underline-offset:2px}
+  .job li a:hover{color:var(--ink)}
+
+  /* GRIDS: skills / education / honors / publications / certs / languages */
+  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  @media(max-width:780px){ .two-col{grid-template-columns:1fr;gap:36px} }
+  .panel h3{font-size:20px;margin-bottom:20px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{
+    font-family:'Space Mono',monospace;font-size:12.5px;color:var(--ink-soft);
+    border:1px solid var(--rule);padding:8px 14px;transition:border-color .2s, color .2s;
+  }
+  .chip:hover{border-color:var(--accent);color:var(--accent)}
+
+  .list-row{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+  .list-row:last-child{border-bottom:none}
+  .list-row .lbl{font-size:15px}
+  .list-row .val{font-family:'Space Mono',monospace;font-size:12px;color:var(--ink-faint);white-space:nowrap}
+
+  .edu-item{padding:16px 0;border-bottom:1px solid var(--rule)}
+  .edu-item:last-child{border-bottom:none}
+  .edu-item .sch{font-family:'Fraunces',serif;font-weight:600;font-size:17px}
+  .edu-item .deg{color:var(--ink-soft);font-size:14px;margin-top:3px}
+  .edu-item .yr{font-family:'Space Mono',monospace;color:var(--ink-faint);font-size:11.5px;margin-top:5px}
+
+  .award{padding:16px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:24px 1fr;gap:12px}
+  .award:last-child{border-bottom:none}
+  .award .mark{color:var(--accent);font-family:'Space Mono',monospace}
+  .award .name{font-weight:600}
+  .award .desc{color:var(--ink-faint);font-size:13.5px;margin-top:2px}
+
+  .pub-entry{padding:18px 0}
+  .pub-entry .pub-title{font-family:'Fraunces',serif;font-size:19px;font-weight:600;font-style:italic}
+  .pub-entry .pub-title a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+  .pub-entry .pub-title a:hover{color:var(--ink)}
+  .pub-entry .pub-meta{font-family:'Space Mono',monospace;font-size:12px;color:var(--ink-faint);margin-top:8px}
+
+  /* FOOTER / CONTACT */
+  .contact{text-align:left;padding:80px 0}
+  .contact h2{font-size:clamp(34px,6vw,58px);margin-bottom:18px;max-width:720px}
+  .contact h2 .accent{color:var(--accent)}
+  .contact p{color:var(--ink-soft);font-size:17px;max-width:520px;margin-bottom:32px}
+  footer{border-top:1px solid var(--ink);padding:28px 0}
+  .footer-inner{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-family:'Space Mono',monospace;font-size:12px;color:var(--ink-faint)}
+  footer a{color:var(--ink-faint);text-decoration:underline;text-underline-offset:2px}
+  footer a:hover{color:var(--accent)}
+</style>
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<header class="masthead">
+  <div class="wrap masthead-inner">
+    <a href="#top" class="brand">Lyoe<span class="dot">.</span>Lee</a>
+    <nav class="masthead-nav" aria-label="Section navigation">
+      <a href="#summary">Summary</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<main id="main">
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="kicker" data-r>Data Sourcing &amp; Strategy</div>
+        <h1 class="name" data-r>Lyoe Lee</h1>
+        <p class="hero-role" data-r>Data Sourcing &amp; Strategy at Citadel Securities</p>
+        <p class="hero-loc mono" data-r>Hong Kong SAR</p>
+        <p class="hero-lead" data-r>Results-driven data professional with 10+ years of experience in financial data strategy, alternative data sourcing, and quantitative research across APAC. Built strategic data partnerships and drove data strategy into China, Japan, Taiwan, South Korea, and India; pioneered custom data products for quant modeling and spearheaded a brand-new Alpha Capture program across APAC.</p>
+        <div class="cta-row" data-r>
+          <a href="#experience" class="btn btn-primary">View Experience →</a>
+          <a href="https://www.linkedin.com/in/lyoe" target="_blank" rel="noopener" class="btn btn-ghost">LinkedIn ↗</a>
+        </div>
+      </div>
+      <div data-r>
+        <div class="photo-frame">
+          <div class="photo-box">
+            <img src="profile.png" alt="Lyoe Lee — Data Sourcing &amp; Strategy at Citadel Securities, Hong Kong" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';" />
+            <div class="fallback" style="display:none">LL</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SUMMARY -->
+  <section id="summary">
+    <div class="wrap">
+      <div class="sec-head" data-r><span class="sec-num mono">01</span><h2>Summary</h2><div class="sec-rule"></div></div>
+      <div class="summary-grid">
+        <div data-r>
+          <p>I source and structure the <strong>alpha-generating alternative data</strong> that powers systematic and quantitative investment strategies across APAC. Over a decade, I've driven data strategy into <strong>China, Japan, Taiwan, South Korea, and India</strong> — building strategic data partnerships and pioneering custom data products for quant modeling.</p>
+          <p>At Citadel Securities I spearheaded a brand-new <strong>Alpha Capture program</strong> across the region. Across roles at Two Sigma and Bloomberg LP, I've led teams, built vendor relationships, and translated on-the-ground market data into modeling-ready products.</p>
+          <p>My background bridges <strong>economics research, quantitative analysis, and data leadership</strong>, with fluency in English, Mandarin, and Cantonese, and limited working Japanese.</p>
+        </div>
+        <div class="stat-list" data-r>
+          <div class="stat"><div class="num">10+</div><div class="lbl">Years in data strategy</div></div>
+          <div class="stat"><div class="num">5+</div><div class="lbl">APAC markets expanded</div></div>
+          <div class="stat"><div class="num">250+</div><div class="lbl">Alpha Capture contributors</div></div>
+          <div class="stat"><div class="num">50+</div><div class="lbl">Partner firms onboarded</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="wrap">
+      <div class="sec-head" data-r><span class="sec-num mono">02</span><h2>Experience</h2><div class="sec-rule"></div></div>
+
+      <div class="job" data-r>
+        <div class="job-meta">
+          <span class="job-idx">01</span>
+          <span class="job-date">2023 — Present</span>
+          <span class="job-loc">Hong Kong SAR</span>
+        </div>
+        <div>
+          <div class="job-co">Citadel Securities</div>
+          <div class="job-title">Data Sourcing &amp; Strategy</div>
+          <ul>
+            <li>Spearheaded expansion and sourcing of numerous alpha-generating alternative datasets across APAC countries.</li>
+            <li>Collaborated with data vendors to build unique datasets, resulting in additional alpha generated.</li>
+            <li>Led the APAC expansion of Citadel Securities' brand-new Alpha Capture program — onboarded 250+ contributors across 50+ firms in 1.5 years.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job" data-r>
+        <div class="job-meta">
+          <span class="job-idx">02</span>
+          <span class="job-date">Jun 2018 — Jun 2023</span>
+          <span class="job-loc">Hong Kong SAR</span>
+        </div>
+        <div>
+          <div class="job-co">Two Sigma</div>
+          <div class="job-title">Data Strategy</div>
+          <ul>
+            <li>Sourced APAC's alpha-generating data and capabilities for quant modeling and Two Sigma's businesses.</li>
+            <li>Led data strategy into China; expanded into key markets — Japan, Taiwan &amp; South Korea.</li>
+            <li>Established key China data partnerships and pioneered customized data products with them.</li>
+            <li>Collaborated with engineers on data-transfer solutions; ran teach-ins for NYC modelers on APAC data &amp; trading landscapes.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job" data-r>
+        <div class="job-meta">
+          <span class="job-idx">03</span>
+          <span class="job-date">2016 — 2018</span>
+          <span class="job-loc">Hong Kong</span>
+        </div>
+        <div>
+          <div class="job-co">Bloomberg LP</div>
+          <div class="job-title">Data Team Leader — APAC Economics, Localization &amp; Profiles</div>
+          <ul>
+            <li>Promoted to manage the Economics data product with a team of 11 across APAC, plus a team of 4 covering Localization &amp; Profiles.</li>
+            <li>Led collaboration with Bloomberg News on big-data analysis, generating unique insights on current events — including <a href="https://www.bloomberg.com/news/articles/2017-04-25/washing-machines-signal-a-cooling-of-china-s-home-buying-frenzy" target="_blank" rel="noopener">featured analysis</a> on China's housing market.</li>
+            <li>Led a team building a dashboard visualizing 1M+ client queries for internal stakeholders.</li>
+            <li>Organized global discussions with product managers and engineers to revamp the Economics data viewer and Terminal search UI based on client feedback.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job" data-r>
+        <div class="job-meta">
+          <span class="job-idx">04</span>
+          <span class="job-date">2013 — 2016</span>
+          <span class="job-loc">Hong Kong</span>
+        </div>
+        <div>
+          <div class="job-co">Bloomberg LP</div>
+          <div class="job-title">Senior Data Analyst — Economics, Greater China</div>
+          <ul>
+            <li>Managed 10+ vendors covering Greater China &amp; East Asia Economics data — 500,000+ time series from 80+ government and private sources.</li>
+            <li>Worked with Bloomberg Economists to close product gaps and develop proprietary economic indices.</li>
+            <li>Improved data quality and timeliness through technology solutions.</li>
+            <li>Spearheaded global projects that grew new data adds by approximately 60% in one year.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job" data-r>
+        <div class="job-meta">
+          <span class="job-idx">05</span>
+          <span class="job-date">2011 — 2013</span>
+          <span class="job-loc">College Park, MD</span>
+        </div>
+        <div>
+          <div class="job-co">University of Maryland</div>
+          <div class="job-title">Course Instructor</div>
+          <ul>
+            <li>Taught Microeconomics to 3 classes of 20–30 undergraduates and assisted a 400-student lecture.</li>
+            <li>Produced current-events-based problem sets and exams applying economic theory.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job" data-r>
+        <div class="job-meta">
+          <span class="job-idx">06</span>
+          <span class="job-date">2008 — 2011</span>
+          <span class="job-loc">Maine</span>
+        </div>
+        <div>
+          <div class="job-co">Colby College</div>
+          <div class="job-title">Research Assistant (2008–2011) · Goldfarb Scholar (2009–2010) · Teaching Assistant (2008–2010)</div>
+          <ul>
+            <li>Constructed a dataset of all Chinese provinces' interprovincial economic policies since the 1950s; authored senior honors thesis <a href="https://www.scirp.org/journal/PaperInformation?PaperID=25090" target="_blank" rel="noopener">"The Flypaper and Teflon Effects: Evidence from China"</a>.</li>
+            <li>Created macro datasets on fiscal and monetary policy since the 19th century for Professor Vuletin's research, "How is Tax Policy Conducted over the Business Cycle?"</li>
+            <li>Analyzed a 1M+ entry dataset on the effects of affirmative-action law; awarded best seminar paper.</li>
+            <li>As Goldfarb Scholar, researched tax policies across 50+ countries over the past century; presented findings on pro-cyclicality.</li>
+            <li>As Teaching Assistant, taught Microeconomics and Macroeconomics to 50–60 undergraduates over 3 semesters.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job" data-r>
+        <div class="job-meta">
+          <span class="job-idx">07</span>
+          <span class="job-date">Jun — Aug 2009</span>
+          <span class="job-loc">Beijing</span>
+        </div>
+        <div>
+          <div class="job-co">Bain &amp; Company</div>
+          <div class="job-title">Intern</div>
+          <ul>
+            <li>Conducted on-site client investigations of Beijing supermarket market shares; identified 3 major competitors and the target demographic.</li>
+            <li>Partnered with the Shanghai team on China luxury-goods industry research for Bain's annual market report.</li>
+            <li>Designed and conducted surveys of 300+ local citizens.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="job" data-r>
+        <div class="job-meta">
+          <span class="job-idx">08</span>
+          <span class="job-date">Jun — Aug 2008</span>
+          <span class="job-loc">Hong Kong</span>
+        </div>
+        <div>
+          <div class="job-co">Ernst &amp; Young</div>
+          <div class="job-title">Summer Intern</div>
+          <ul>
+            <li>Reviewed monthly tax and financial statements for 3 corporate clients; prepared Inland Revenue submissions.</li>
+            <li>Prepared and completed tax filings for 200+ Hong Kong and international individual clients.</li>
+            <li>Audited client financial reports and assisted with annual tax reports.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS / LANGUAGES / CERTIFICATIONS -->
+  <section id="skills">
+    <div class="wrap">
+      <div class="sec-head" data-r><span class="sec-num mono">03</span><h2>Skills, Languages &amp; Certifications</h2><div class="sec-rule"></div></div>
+      <div class="two-col">
+        <div class="panel" data-r>
+          <h3>Top Skills</h3>
+          <div class="chips">
+            <span class="chip">Data Management</span>
+            <span class="chip">Leadership</span>
+            <span class="chip">Statistical Data Analysis</span>
+          </div>
+          <h3 style="margin-top:36px">Languages</h3>
+          <div class="list-row"><span class="lbl">English</span><span class="val mono">Native / Bilingual</span></div>
+          <div class="list-row"><span class="lbl">Mandarin</span><span class="val mono">Native / Bilingual</span></div>
+          <div class="list-row"><span class="lbl">Cantonese</span><span class="val mono">Native / Bilingual</span></div>
+          <div class="list-row"><span class="lbl">Japanese</span><span class="val mono">Limited Working</span></div>
+        </div>
+        <div class="panel" data-r>
+          <h3>Certifications</h3>
+          <div class="list-row"><span class="lbl">Claude Code in Action</span><span class="val mono">Anthropic</span></div>
+          <div class="list-row"><span class="lbl">AWS Machine Learning Foundation</span><span class="val mono">Udacity, 2022</span></div>
+          <div class="list-row"><span class="lbl">Data Science</span><span class="val mono">General Assembly, 2017</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="wrap">
+      <div class="sec-head" data-r><span class="sec-num mono">04</span><h2>Education</h2><div class="sec-rule"></div></div>
+      <div class="two-col">
+        <div class="panel" data-r>
+          <h3>Degrees &amp; Coursework</h3>
+          <div class="edu-item">
+            <div class="sch">University of Maryland, College Park</div>
+            <div class="deg">Master's of Economics — International Finance &amp; Public Finance</div>
+            <div class="yr">2011 — 2013</div>
+          </div>
+          <div class="edu-item">
+            <div class="sch">Colby College</div>
+            <div class="deg">B.A., Double Major — Economics (concentration: Financial Markets) &amp; Mathematics</div>
+            <div class="yr">2007 — 2011</div>
+          </div>
+          <div class="edu-item">
+            <div class="sch">Li Po Chun United World College</div>
+            <div class="deg">International Baccalaureate (IB)</div>
+            <div class="yr">2005 — 2007</div>
+          </div>
+          <div class="edu-item">
+            <div class="sch">Udacity</div>
+            <div class="deg">AWS Machine Learning Foundation</div>
+            <div class="yr">2022</div>
+          </div>
+          <div class="edu-item">
+            <div class="sch">General Assembly</div>
+            <div class="deg">Data Science</div>
+            <div class="yr">2017</div>
+          </div>
+        </div>
+
+        <!-- HONORS -->
+        <div class="panel" data-r>
+          <h3>Honors &amp; Awards</h3>
+          <div class="award"><span class="mark">★</span><div><div class="name">Phi Beta Kappa</div><div class="desc">Top 10% nationally</div></div></div>
+          <div class="award"><span class="mark">★</span><div><div class="name">Magna Cum Laude</div><div class="desc">Top 5%</div></div></div>
+          <div class="award"><span class="mark">★</span><div><div class="name">Robert W. Pullen Award</div><div class="desc">Top research assistant</div></div></div>
+          <div class="award"><span class="mark">★</span><div><div class="name">National Statistical Honors</div><div class="desc">Top 5 in statistics</div></div></div>
+          <div class="award"><span class="mark">★</span><div><div class="name">Goldfarb Center Faculty-Student Collaborative Research Grant</div><div class="desc">Awarded to 2 researchers per year</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PUBLICATIONS -->
+  <section id="publications">
+    <div class="wrap">
+      <div class="sec-head" data-r><span class="sec-num mono">05</span><h2>Publications</h2><div class="sec-rule"></div></div>
+      <div class="pub-entry" data-r>
+        <div class="pub-title"><a href="https://www.scirp.org/journal/PaperInformation?PaperID=25090" target="_blank" rel="noopener">The Flypaper and Teflon Effects: Evidence from China</a></div>
+        <div class="pub-meta mono">Modern Economy — Scientific Research Publishing (SCIRP)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div data-r>
+        <h2>Let's <span class="accent">connect</span>.</h2>
+        <p>Open to conversations on data strategy, alternative data, and quantitative research across APAC and beyond.</p>
+        <div class="cta-row">
+          <a href="https://www.linkedin.com/in/lyoe" target="_blank" rel="noopener" class="btn btn-primary">Connect on LinkedIn →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>Lyoe Lee &middot; Hong Kong SAR &middot; Data Sourcing &amp; Strategy</span>
+    <span>
+      <a href="https://lyoelee.github.io" target="_blank" rel="noopener">lyoelee.github.io</a> &middot;
+      <a href="https://www.linkedin.com/in/lyoe" target="_blank" rel="noopener">LinkedIn</a> &middot;
+      © <span id="yr"></span>
+    </span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const prefersReduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!prefersReduced) {
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(en => {
+        if (en.isIntersecting) { en.target.classList.add('reveal-in'); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('[data-r]').forEach((el, i) => {
+      el.style.transitionDelay = (Math.min(i % 6, 5) * 0.05) + 's';
+      io.observe(el);
+    });
+  } else {
+    document.querySelectorAll('[data-r]').forEach(el => el.classList.add('reveal-in'));
+  }
+</script>
+</body>
+</html>
